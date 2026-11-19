@@ -7,7 +7,7 @@ Core.
 
 | | |
 | --- | --- |
-| Adapter version | `2.0.0-beta.1` (= the Eventhub SDK release it ships with; stamped in every source file header) |
+| Adapter version | `2.0.0` (= the Eventhub SDK release it ships with; stamped in every source file header) |
 | Airship iOS | **19.x, 20.x and 21.x** — one source (tested: 19.11.10, 20.12.1, 21.1.0) |
 | iOS / Xcode | iOS 15+ (Airship 19) or iOS 16+ (Airship 20 / 21); Xcode 26.6+ (Airship 21: Xcode 27.1+) |
 | Swift | Swift 5 **and** Swift 6 language mode |
@@ -19,7 +19,7 @@ Core.
 The adapter is **source you copy into your app**, not a package you depend on — so it compiles
 against whichever Airship 19/20/21 you already pin, and you can read every line of it.
 
-1. Add the Eventhub SDK (`EventhubSDK`: local Swift package, manual XCFrameworks or CocoaPods `:path` pod) as described in the README of the release zip `EventhubSDK-ios-<version>.zip`.
+1. Add the Eventhub SDK (`EventhubSDK`: local Swift package, manual XCFrameworks or CocoaPods `:path` pod) as described in the README of the release zip `eventhub-sdk-iOS-v<version>.zip`.
 2. Copy the folder `Sources/EventhubAirshipAdapter/` (four Swift files) from the **same release
    tag** as your Eventhub SDK into your project. Recommended: a target or local Swift package of its
    own named `EventhubAirshipAdapter` that depends on `EventhubSDK` and `AirshipCore`, so the
@@ -93,7 +93,7 @@ the next occupancy sync. Work not delivered before the process ends is lost by d
 The adapter is developed in `EventhubSDK/Adapters/Airship/` and copied into the public
 `EventhubSdkAdapters` repo at release. `./test-matrix.sh` builds the real Core as a static
 XCFramework (`Release/CoreXCFramework/build-core-xcframework.sh --slices sim` in the SDK repo) and runs the Swift Testing suite once per Airship major ×
-Swift language mode on simulators (19.11.10 / 20.12.1 with Xcode 26.6, 21.1.0 with Xcode 27.1); it
+Swift language mode on simulators (19.11.10 / 20.12.1 with Xcode 26.6, 21.1.0 with Xcode 27.2); it
 prints a result table and exits non-zero on any failure. Everything it generates (`Package.swift`,
 `.matrix/`, DerivedData under `~/Library/Developer/Xcode/DerivedData/EventhubAirshipAdapter-matrix/`)
 stays out of git. The tests never call `Airship.takeOff` and need no Airship credentials: they drive

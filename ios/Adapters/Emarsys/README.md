@@ -7,7 +7,7 @@ segments can say "visited place P in the last R days".
 
 | | |
 | --- | --- |
-| Adapter version | `2.0.0-beta.1` (= the Eventhub SDK release it ships with; stamped in every source file header) |
+| Adapter version | `2.0.0` (= the Eventhub SDK release it ships with; stamped in every source file header) |
 | Emarsys iOS | **3.10.x** (tested: 3.10.0 and 3.10.2, the latest; there is no 3.11 or 4.x yet) |
 | iOS / Xcode | iOS 15+ (Eventhub Core's floor; Emarsys itself needs iOS 14); Xcode 26.6+ |
 | Swift | Swift 5 **and** Swift 6 language mode |
@@ -19,7 +19,7 @@ segments can say "visited place P in the last R days".
 The adapter is **source you copy into your app**, not a package you depend on — so it compiles
 against whichever Emarsys 3.10.x you already pin, and you can read every line of it.
 
-1. Add the Eventhub SDK (`EventhubSDK`: local Swift package, manual XCFrameworks or CocoaPods `:path` pod) as described in the README of the release zip `EventhubSDK-ios-<version>.zip`.
+1. Add the Eventhub SDK (`EventhubSDK`: local Swift package, manual XCFrameworks or CocoaPods `:path` pod) as described in the README of the release zip `eventhub-sdk-iOS-v<version>.zip`.
 2. Copy the folder `Sources/EventhubEmarsysAdapter/` (five Swift files) from the **same release
    tag** as your Eventhub SDK into your project. Recommended: a target or local Swift package of its
    own named `EventhubEmarsysAdapter` that depends on `EventhubSDK` and Emarsys, so the adapter's
@@ -122,7 +122,7 @@ Core's included — whenever it refreshes its regions and when it is disabled (E
 The adapter is developed in `EventhubSDK/Adapters/Emarsys/` and copied into the public
 `EventhubSdkAdapters` repo at release. `./test-matrix.sh` builds the real Core as a static
 XCFramework (`Release/CoreXCFramework/build-core-xcframework.sh --slices sim` in the SDK repo) and runs the Swift Testing suite in six
-cells: Emarsys 3.10.0 and 3.10.2 with Xcode 26.6 on iOS 15.5, and 3.10.2 with Xcode 27.1 on iOS 27.0,
+cells: Emarsys 3.10.0 and 3.10.2 with Xcode 26.6 on iOS 15.5, and 3.10.2 with Xcode 27.2 on iOS 27.2,
 each in Swift 5 and Swift 6 language mode. It prints a result table and exits non-zero on any
 failure; `./test-matrix.sh 3.10.2` or `./test-matrix.sh xcode27` runs a subset. Everything it
 generates (`Package.swift`, `.matrix/`, DerivedData under

@@ -1,4 +1,4 @@
-// EventhubAirshipAdapter 2.0.0-beta.1 — Airship iOS 19.x / 20.x / 21.x. Copy-in source (see README).
+// EventhubAirshipAdapter 2.0.0 — Airship iOS 19.x / 20.x / 21.x. Copy-in source (see README).
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Eventhub GmbH
 //
@@ -108,9 +108,8 @@ enum AirshipOccupancyDiff {
     /// the live tag; an exit stamps the permanent tag too (F2: a real exit proves a visit whose
     /// enter was dropped) and removes the live tag. Same for `isInitialState` events.
     ///
-    /// `if` instead of `switch`: the binary Core is built with library evolution, where `Transition`
-    /// is a non-frozen enum (a `switch` would need `@unknown default`, which a source-built Core
-    /// then warns about as unreachable).
+    /// `Transition` has exactly two cases and is `@frozen` since the port freeze (SP3), so the
+    /// `if … == .enter` / else below covers both; an exhaustive `switch` would work as well.
     static func edit(for event: GeofenceEvent) -> AirshipTagEdit {
         let permanent = AirshipTagGrammar.permanentTag(for: event.place)
         let live = AirshipTagGrammar.liveTag(for: event.place)

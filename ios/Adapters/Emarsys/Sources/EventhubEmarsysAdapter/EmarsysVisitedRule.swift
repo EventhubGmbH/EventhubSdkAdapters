@@ -1,4 +1,4 @@
-// EventhubEmarsysAdapter 2.0.0-beta.1 — Emarsys iOS 3.10.x. Copy-in source (see README).
+// EventhubEmarsysAdapter 2.0.0 — Emarsys iOS 3.10.x. Copy-in source (see README).
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Eventhub GmbH
 //
