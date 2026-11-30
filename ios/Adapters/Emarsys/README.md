@@ -7,7 +7,7 @@ segments can say "visited place P in the last R days".
 
 | | |
 | --- | --- |
-| Adapter version | `2.0.0` (= the Eventhub SDK release it ships with; stamped in every source file header) |
+| Adapter version | `2.0.1` (= the Eventhub SDK release it ships with; stamped in every source file header) |
 | Emarsys iOS | **3.10.x** (tested: 3.10.0 and 3.10.2, the latest; there is no 3.11 or 4.x yet) |
 | iOS / Xcode | iOS 15+ (Eventhub Core's floor; Emarsys itself needs iOS 14); Xcode 26.6+ |
 | Swift | Swift 5 **and** Swift 6 language mode |

@@ -18,7 +18,7 @@ class ScaffoldTest {
         val provider: EngagementProvider = NoopEngagementProvider()
         assertTrue(provider is NoopEngagementProvider)
         assertEquals("Emarsys", Emarsys::class.java.simpleName)
-        assertEquals("2.0.0", AdapterInfo.VERSION)
+        assertEquals("2.0.1", AdapterInfo.VERSION)
         assertEquals(listOf("3.10", "3.11"), AdapterInfo.SUPPORTED_EMARSYS_LINES)
         assertEquals(listOf("3.11.1"), AdapterInfo.REFUSED_EMARSYS_VERSIONS)
     }

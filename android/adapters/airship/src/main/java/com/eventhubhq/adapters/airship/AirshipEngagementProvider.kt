@@ -1,4 +1,4 @@
-// EventhubAirshipAdapter 2.0.0 — Airship Android 19.x / 20.x / 21.x. Copy-in source module.
+// EventhubAirshipAdapter 2.0.1 — Airship Android 19.x / 20.x / 21.x. Copy-in source module.
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Eventhub GmbH
 //

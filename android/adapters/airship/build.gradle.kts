@@ -1,4 +1,4 @@
-// EventhubAirshipAdapter 2.0.0 — the Eventhub SDK 2.0 engagement adapter for Airship (Android).
+// EventhubAirshipAdapter 2.0.1 — the Eventhub SDK 2.0 engagement adapter for Airship (Android).
 // Supported: Airship Android 19.x, 20.x and 21.x (tested 19.13.10, 20.12.3, 21.1.0), minSdk 26.
 // Copy-in source module (design spec §4.2): include this folder as a Gradle module of your app and
 // state your Airship version in gradle.properties (`eventhubAirshipVersion=<x.y.z>`, required) — see
@@ -98,7 +98,7 @@ extensions.configure<org.jetbrains.kotlin.gradle.dsl.KotlinAndroidProjectExtensi
 
 dependencies {
     // Eventhub Core, from the Maven repository of the Eventhub SDK zip (README of the SDK).
-    implementation("com.eventhubhq:eventhub-core:2.0.0")
+    implementation("com.eventhubhq:eventhub-core:2.0.1")
     // Core's coroutines pin (the identity StateFlow).
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
     implementation("com.urbanairship.android:urbanairship-core") {

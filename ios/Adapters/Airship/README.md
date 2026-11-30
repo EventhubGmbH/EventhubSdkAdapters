@@ -7,7 +7,7 @@ Core.
 
 | | |
 | --- | --- |
-| Adapter version | `2.0.0` (= the Eventhub SDK release it ships with; stamped in every source file header) |
+| Adapter version | `2.0.1` (= the Eventhub SDK release it ships with; stamped in every source file header) |
 | Airship iOS | **19.x, 20.x and 21.x** — one source (tested: 19.11.10, 20.12.1, 21.1.0) |
 | iOS / Xcode | iOS 15+ (Airship 19) or iOS 16+ (Airship 20 / 21); Xcode 26.6+ (Airship 21: Xcode 27.1+) |
 | Swift | Swift 5 **and** Swift 6 language mode |

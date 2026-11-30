@@ -1,4 +1,4 @@
-// EventhubEmarsysAdapter 2.0.0 — Emarsys Android 3.10.x / 3.11.x (not 3.11.1). Copy-in source module.
+// EventhubEmarsysAdapter 2.0.1 — Emarsys Android 3.10.x / 3.11.x (not 3.11.1). Copy-in source module.
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Eventhub GmbH
 //

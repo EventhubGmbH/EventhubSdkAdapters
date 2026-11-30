@@ -1,11 +1,11 @@
-# Eventhub SDK Adapters — 2.0.0
+# Eventhub SDK Adapters — 2.0.1
 
 The open-source **engagement adapters** of the Eventhub SDK 2.0: small source folders you copy into
 your app to connect the Eventhub Core to the Airship or Emarsys SDK your app already runs. The
 compiled Core itself is **provided by Eventhub (Google Drive)** and is not in this repository:
-one zip per platform — `eventhub-sdk-iOS-v2.0.0.zip` (`EventhubCore.xcframework` with the
+one zip per platform — `eventhub-sdk-iOS-v2.0.1.zip` (`EventhubCore.xcframework` with the
 `EventhubSDK` wrapper, the Swift package manifest, the podspec and the integration guide) and
-`eventhub-sdk-Android-v2.0.0.zip` (a local Maven repository with `com.eventhubhq:eventhub-core`
+`eventhub-sdk-Android-v2.0.1.zip` (a local Maven repository with `com.eventhubhq:eventhub-core`
 and the integration guide).
 
 > This branch (`master`) is **release-only**: every commit is made by Eventhub's release lane, one
@@ -18,7 +18,7 @@ and the integration guide).
 
 | | |
 |---|---|
-| Core version | **2.0.0** — use the adapters of this tag with `eventhub-sdk-iOS-v2.0.0.zip` and `eventhub-sdk-Android-v2.0.0.zip` (same number) |
+| Core version | **2.0.1** — use the adapters of this tag with `eventhub-sdk-iOS-v2.0.1.zip` and `eventhub-sdk-Android-v2.0.1.zip` (same number) |
 | Where the Core is | provided by Eventhub (Google Drive), one folder per platform: the zip, the integration guide (`README_Eventhub_SDK_iOS_v<version>.pdf` / `README_Eventhub_SDK_Android_v<version>.pdf`) and `checksums.txt` (SHA-256 of the zip) |
 | iOS Airship adapter | `ios/Adapters/Airship/` — Airship iOS **19.x, 20.x, 21.x**, one source |
 | iOS Emarsys adapter | `ios/Adapters/Emarsys/` — Emarsys iOS **3.10.x** |
@@ -45,7 +45,7 @@ and the integration guide).
 
 ## Install on iOS
 
-1. **Get the Core.** Download `eventhub-sdk-iOS-v2.0.0.zip` from the folder Eventhub shares with you,
+1. **Get the Core.** Download `eventhub-sdk-iOS-v2.0.1.zip` from the folder Eventhub shares with you,
    compare it with `checksums.txt`, unzip it into your app repository (for example `Vendor/EventhubSDK/`)
    and follow its `README.md` for one of the three paths — **local Swift package** (recommended), **manual**
    XCFrameworks, or the **`:path` pod** for React Native apps on CocoaPods. The zip carries the same
@@ -85,10 +85,10 @@ troubleshooting and the migration from 1.x — is in the integration guide insid
 
 ## Install on Android
 
-1. **Get the Core.** Download `eventhub-sdk-Android-v2.0.0.zip` from the folder Eventhub shares with
+1. **Get the Core.** Download `eventhub-sdk-Android-v2.0.1.zip` from the folder Eventhub shares with
    you, compare it with `checksums.txt`, unzip it into your app repository (for example
    `vendor/eventhub-sdk/`) and follow its `README.md`: add its local Maven repository `eventhub-maven/`
-   in `settings.gradle.kts` and `implementation("com.eventhubhq:eventhub-core:2.0.0")` in your app
+   in `settings.gradle.kts` and `implementation("com.eventhubhq:eventhub-core:2.0.1")` in your app
    module. The zip carries the same adapter folders as this tag (`adapters/`), so one download is complete.
 2. **Copy the adapter** of the same version into your project — for Airship `android/adapters/airship/`,
    e.g. as `eventhub-airship-adapter/` — include it as a Gradle module and state the Airship version

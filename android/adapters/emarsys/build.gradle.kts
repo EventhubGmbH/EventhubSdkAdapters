@@ -1,4 +1,4 @@
-// EventhubEmarsysAdapter 2.0.0 — the Eventhub SDK 2.0 engagement adapter for Emarsys (Android).
+// EventhubEmarsysAdapter 2.0.1 — the Eventhub SDK 2.0 engagement adapter for Emarsys (Android).
 // Supported: Emarsys Android 3.10.x and 3.11.x except 3.11.1 (tested 3.10.2, 3.11.4), minSdk 26.
 // Copy-in source module (design spec §4.2): include this folder as a Gradle module of your app and
 // state your Emarsys version in gradle.properties (`eventhubEmarsysVersion=<x.y.z>`, required) — see
@@ -104,7 +104,7 @@ extensions.configure<org.jetbrains.kotlin.gradle.dsl.KotlinAndroidProjectExtensi
 
 dependencies {
     // Eventhub Core, from the Maven repository of the Eventhub SDK zip (README of the SDK).
-    implementation("com.eventhubhq:eventhub-core:2.0.0")
+    implementation("com.eventhubhq:eventhub-core:2.0.1")
     // Core's coroutines pin (the identity StateFlow).
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
     implementation("com.emarsys:emarsys-sdk") {

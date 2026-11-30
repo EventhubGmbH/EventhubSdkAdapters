@@ -5,6 +5,29 @@ bumps both. Each tag of this repository is the Core version the adapters were bu
 compiled Core of the same version is provided by Eventhub (Google Drive) as `eventhub-sdk-iOS-v<v>.zip`
 and `eventhub-sdk-Android-v<v>.zip`.
 
+## 2.0.1 — fixes from the first customer test, iOS and Android
+
+A patch release on both platforms: the compiled Core `2.0.1` for iOS and Android and the four copy-in
+adapters at the same version. **No API change and no change to the engagement port**; the adapters'
+sources are unchanged apart from the version.
+
+- **iOS — a boundary iOS refuses keeps the places.** When the tournament boundary is larger than iOS can
+  monitor, `2.0.0` withdrew every region and reported an exit right after the entry at app start. `2.0.1`
+  keeps the places registered; location tracking stays on and on-site is computed from location updates.
+- **Android — a repeated `start` reports nothing.** Calling `start` again while the SDK was active made
+  `2.0.0` report an exit followed by an entry for every place the user was in. `2.0.1` reports neither;
+  calling `start` on every app launch is safe. Android applies the same rule as iOS when the boundary is
+  refused for good.
+- **Both — the `geofence` analytics event follows the web page.** `lat` / `lng` / `lat_lng` and the new
+  `horizontalAccuracy` are the device position (left out when the SDK knows none), the place centre moves
+  to the new `place_lat_lng`, and `place_id` is a number. The event your adapter receives (`onGeofence`)
+  is unchanged.
+- **Core (Eventhub, Google Drive):** `eventhub-sdk-iOS-v2.0.1.zip` and `eventhub-sdk-Android-v2.0.1.zip`,
+  each with its integration guide and `checksums.txt`; requirements as in `2.0.0`.
+
+Update: replace the Core with the `2.0.1` zip (Android: `com.eventhubhq:eventhub-core:2.0.1`) and the
+adapter folders with the ones of this tag. No code change in your app.
+
 ## 2.0.0 — first release, iOS and Android
 
 The first 2.0 release on both platforms: the compiled Core `2.0.0` for iOS and Android and the four

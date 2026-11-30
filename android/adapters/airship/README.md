@@ -7,7 +7,7 @@ Core.
 
 | | |
 | --- | --- |
-| Adapter version | `2.0.0` (= the Eventhub SDK release it ships with; stamped in every source file header) |
+| Adapter version | `2.0.1` (= the Eventhub SDK release it ships with; stamped in every source file header) |
 | Airship Android | **19.x, 20.x and 21.x** (tested: 19.13.10, 20.12.3, 21.1.0) — the version you state in `eventhubAirshipVersion`, pinned strictly |
 | Android | minSdk 26, compileSdk 36 (Airship 20 / 21 require 36), Java 17 |
 | Kotlin | 2.2.10 or later (Airship 20 requires Kotlin 2.2.0+, Airship 21 is built with 2.2.20) |

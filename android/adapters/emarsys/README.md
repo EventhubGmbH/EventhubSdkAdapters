@@ -7,7 +7,7 @@ segments can say "visited place P in the last R days".
 
 | | |
 | --- | --- |
-| Adapter version | `2.0.0` (= the Eventhub SDK release it ships with; stamped in every source file header) |
+| Adapter version | `2.0.1` (= the Eventhub SDK release it ships with; stamped in every source file header) |
 | Emarsys Android | **3.10.x and 3.11.x, except 3.11.1** (tested: 3.10.2 and 3.11.4) — the version you state in `eventhubEmarsysVersion`, pinned strictly. 3.11.1 is refused: Emarsys names a setup crash in it, fixed in 3.11.2 |
 | Android | minSdk 26 (Eventhub Core's floor; Emarsys itself needs 24), compileSdk 36 (Emarsys 3.11 requires 36), Java 17 |
 | Kotlin | the adapter's source is Kotlin 2.2. **Emarsys 3.11.2 and later need Kotlin 2.3 or newer in your app** (Emarsys's own requirement: its `mobile-engage` module brings `kotlin-stdlib` 2.4.x, which older Kotlin compilers cannot read); 3.10.x works with Kotlin 2.2 |

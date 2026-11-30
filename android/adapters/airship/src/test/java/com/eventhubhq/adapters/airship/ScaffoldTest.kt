@@ -17,7 +17,7 @@ class ScaffoldTest {
         val provider: EngagementProvider = NoopEngagementProvider()
         assertTrue(provider is NoopEngagementProvider)
         assertEquals("CustomEvent", CustomEvent::class.java.simpleName)
-        assertEquals("2.0.0", AdapterInfo.VERSION)
+        assertEquals("2.0.1", AdapterInfo.VERSION)
         assertEquals(listOf(19, 20, 21), AdapterInfo.SUPPORTED_AIRSHIP_MAJORS)
     }
 
