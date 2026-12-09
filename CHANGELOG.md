@@ -5,6 +5,31 @@ bumps both. Each tag of this repository is the Core version the adapters were bu
 compiled Core of the same version is provided by Eventhub (Google Drive) as `eventhub-sdk-iOS-v<v>.zip`
 and `eventhub-sdk-Android-v<v>.zip`.
 
+## 2.0.2 — analytics events on a relaunch, iOS and Android
+
+A patch release on both platforms: the compiled Core `2.0.2` for iOS and Android and the four copy-in
+adapters at the same version. **No API change and no change to the engagement port**; the adapters'
+sources are unchanged apart from the version.
+
+- **iOS — no analytics event lost on a relaunch.** When iOS relaunched the terminated app for a region
+  crossing, `2.0.0` and `2.0.1` could drop the `geofence` analytics event of that crossing; the event
+  your adapter receives (`onGeofence`) was not affected. `2.0.2` holds analytics events until the
+  analytics client is ready and delivers each once. Android applies the same rule.
+- **Both — one analytics event per crossing.** When the operating system reports a crossing the SDK has
+  already recorded, your adapter still receives it, but no second `geofence` analytics event is sent.
+- **Both — a consent withdrawal always clears the analytics data.** Setting the tracking consent to
+  `false` removes the stored analytics data also when consent is granted again right away.
+- **Known limits.** In three cases a crossing reaches your adapter but sends no analytics event: an exit
+  that follows a silent "outside" result of the SDK's own location check; a crossing whose earlier event
+  never reached analytics; a re-entry after an exit the operating system never reported. An analytics
+  event produced just before a consent withdrawal can still be sent if consent is granted again
+  immediately. Planned for a later version.
+- **Core (Eventhub, Google Drive):** `eventhub-sdk-iOS-v2.0.2.zip` and `eventhub-sdk-Android-v2.0.2.zip`,
+  each with its integration guide and `checksums.txt`; requirements as in `2.0.0`.
+
+Update: replace the Core with the `2.0.2` zip (Android: `com.eventhubhq:eventhub-core:2.0.2`) and the
+adapter folders with the ones of this tag. No code change in your app.
+
 ## 2.0.1 — fixes from the first customer test, iOS and Android
 
 A patch release on both platforms: the compiled Core `2.0.1` for iOS and Android and the four copy-in
